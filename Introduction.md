@@ -4,7 +4,7 @@ Welcome to the official documentation for the RegisterRAG project. This Wiki aim
 
 ## Table of Contents
 
-- [Welcome to the RegisterRAG Wiki!](#welcome-to-the-registerrag-wiki)
+- [Welcome to the RegisterRAG Wiki](#welcome-to-the-registerrag-wiki)
   - [Table of Contents](#table-of-contents)
   - [Introduction](#introduction)
   - [Installation Guide](#installation-guide)
