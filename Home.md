@@ -6,3 +6,4 @@ Welcome to the official documentation for the RegisterRAG project. This Wiki aim
 
 1. [Introduction](https://github.com/Charon-ops/RegisterRAG/wiki/Introduction)
 2. [Installation Guide](https://github.com/Charon-ops/RegisterRAG/wiki/Installation-Guide)
+3. [Docker Service](https://github.com/Charon-ops/RegisterRAG/wiki/Docker-Service)
