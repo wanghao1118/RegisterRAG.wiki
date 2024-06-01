@@ -4,8 +4,8 @@ To streamline deployment processes, we utilize Docker for running services that 
 
 For API documentation pertaining to each Docker service, please visit the links below:
 
-- [Embedding Service](https://github.com/Charon-ops/RegisterRAG/wiki/Docker-Embedding)
-- [Store Service](https://github.com/Charon-ops/RegisterRAG/wiki/Docker-Store)
-- [Rerank Service](https://github.com/Charon-ops/RegisterRAG/wiki/Docker-Rerank)
-- [Zip Service](https://github.com/Charon-ops/RegisterRAG/wiki/Docker-Zip)
-- [Chat Service](https://github.com/Charon-ops/RegisterRAG/wiki/Docker-Chat)
+- [Embedding Service](https://github.com/Charon-ops/RegisterRAG/wiki/Embedding-Service)
+- [Store Service](https://github.com/Charon-ops/RegisterRAG/wiki/Store-Service)
+- [Rerank Service](https://github.com/Charon-ops/RegisterRAG/wiki/Rerank-Service)
+- [Zip Service](https://github.com/Charon-ops/RegisterRAG/wiki/Zip-Service)
+- [Chat Service](https://github.com/Charon-ops/RegisterRAG/wiki/Chat-Service)
