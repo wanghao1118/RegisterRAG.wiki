@@ -34,7 +34,7 @@ Follow the steps below to install RegisterRAG on your system:
     cd RegisterRAG
     ```
 
-3. Follow the deployment instructions provided in the README file.
+3. Follow the deployment instructions provided [here](https://github.com/Charon-ops/RegisterRAG/wiki/Installation-Guide).
 
 ## Configuration
 
